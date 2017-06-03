@@ -2,7 +2,7 @@
 
 In this wiki, we will be publishing our basic design guidelines, supported devices, and our recommended applications for designing wireframes, visuals and prototypes.
 
-### The UXD Team supports the following repositories and projects:
+### This UXD Team supports the following repositories and projects:
 __GitHub Repositories__
 - [fabric8-ui](https://github.com/fabric8io/fabric8-ui)
 - [fabric8-planner](https://github.com/fabric8io/fabric8-planner/)
