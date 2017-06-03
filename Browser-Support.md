@@ -1,4 +1,4 @@
-# Documentation
+# Browser Support
 
 See [https://www.patternfly.org](https://www.patternfly.org) and [http://getbootstrap.com/](http://getbootstrap.com/).
 
