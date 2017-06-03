@@ -31,6 +31,6 @@ __GitHub Repositories__
 __Projects__
 <ul>
   <li style="list-style: none">
-    <a href="https://openshift.io"><img src="assets/img/openshift_logo_black.png" target="_blank" width="150px" /></a>
+    <a href="https://openshift.io">OpenShift.io</a>
   </li>
 </ul>
