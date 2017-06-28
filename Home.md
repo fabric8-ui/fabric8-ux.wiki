@@ -9,11 +9,11 @@ __GitHub Repositories__
 <ul>
   <li style="list-style: none">
     <i class="fa fa-github"></i>
-    <a href="https://github.com/fabric8io/fabric8-ui">fabric8-ui</a>
+    <a href="https://github.com/fabric8-ui/fabric8-platform">fabric8-platform</a>
   </li>
   <li style="list-style: none">
     <i class="fa fa-github"></i>
-    <a href="https://github.com/fabric8io/fabric8-planner/">fabric8-planner</a>
+    <a href="https://github.com/fabric8-ui/fabric8-planner/">fabric8-planner</a>
   <li style="list-style: none">
     <i class="fa fa-github"></i>
     <a href="https://github.com/fabric8-ui/ngx-widgets">fabric8-ui/ngx-widgets</a>
